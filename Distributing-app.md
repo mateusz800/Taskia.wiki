@@ -1,12 +1,10 @@
-You have to have _fastlane_  installed.
+You have to have _fastlane_ installed.
 
 ## Generate screenshots
-* Build app and make screenshots:
+* Build app and create images from screenshoots:
 `fastlane grab_screens`
-* Make screenshots without rebuilding app:
-`fastlane screengrab`
-* Frame screenshots:
-`fastlane frameit` (you have to be in _fastlane/metadata/android_ folder)
+* Upload images to store
+e.g. `fastlane supply --track beta --version_code 6`
 
 ## Publish app
 * Publish beta version:
